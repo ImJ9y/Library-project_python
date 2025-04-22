@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Edit Book</title>
+  </head>
+  <body>
+    <form action="/edit" method="POST">
+        <!-- PASSING BOOK ID -->
+        <input type="hidden" name="id" value="{{ book.id }}">
+
+        <p> Book Name: {{ book.title }} </p>
+        <p> Current Rating: {{book.rating}}/10.0 </p>
+        <p>
+            <input type="number" placeholder="New Rating" id="rating" name="rating" step="0.1" min="0" max="10"/>
+            <button type="submit">Change Rating</button>
+        </p>
+    </form>
+  </body>
+</html>
